@@ -1,5 +1,5 @@
 body {
-  display: flex;
+ display: flex;
   justify-content: center;
   align-items: center;
   gap: 20px;
@@ -9,6 +9,9 @@ body {
   font-size: 20px;
   font-weight: bold;
 }
+
+
+
 
 .little-professor {
   display: flex;
@@ -24,6 +27,9 @@ body {
   border-bottom-right-radius: 55px;
 }
 
+
+
+
 .display {
   height: 100px;
   padding: 20px;
@@ -33,9 +39,15 @@ body {
   font-family: sans-serif;
 }
 
+
+
+
 :where(#try) {
   display: block;
 }
+
+
+
 
 .buttons {
   display: grid;
@@ -44,6 +56,9 @@ body {
   margin-bottom: 40px;
   margin-inline: 50px;
 }
+
+
+
 
 button {
   border: none;
@@ -60,18 +75,98 @@ button {
     var(--shadow) rgb(0 0 0 / 0.5);
 }
 
+
+
+
 button:active:not(:disabled) {
   --shadow: 0 0 0;
   translate: 1px 1px;
   transition: all 0.3s;
 }
 
+
+
+
 button:disabled {
   background-color: oklch(81.798% 0.06976 77.788);
   color: #666666;
 }
 
+
+
+
 .hide {
   display: none;
+}
 
+
+
+
+.sidebar button {
+  width: 100%;
+}
+fieldset {
+  margin-block: 10px;
+  border: 2px solid rgb(134 59 30);
+  border-radius: 10px;
+  padding-block: 0;
+}
+
+
+
+
+legend {
+  padding-inline: 10px;
+  color: rgb(105, 29 , 0);
+}
+
+
+
+
+label {
+  display: block;
+  margin-block: 15px;
+}
+
+[type="radio"] {
+  appearance: none;
+  margin: 0;
+}
+
+
+.setting {
+    display: inline-block;
+    border-radius: 50%;
+    height: 1em;
+    width: 1em;
+    text-align: text-top;
+    line-height: calc(1em - 2px);
+}
+
+input:checked+.setting {
+    background-color: rgb(24 136 255);
+    color: white;
+}
+
+
+.setting-off {
+  line-height: 1em;
+  background-color: black;
+  color: white;
+}
+
+
+.setting-on {
+  display: none;
+}
+
+
+input:checked + .setting-off {
+  display: none;
+}
+
+
+input:checked + .setting-off + .setting-on {
+  display: inline-block;
+  translate: -1px 1px;
 }
